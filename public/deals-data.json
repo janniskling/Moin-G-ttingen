@@ -1,6 +1,6 @@
 [
   {
-    "id": "iniw51mc1",
+    "id": "6bl1zj628",
     "store": "Kaufland",
     "title": "DR. OETKER",
     "price": "1,79",
@@ -12,7 +12,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "cutamwtk4",
+    "id": "m7dap1qaz",
     "store": "Kaufland",
     "title": "ORIGINAL WAGNER",
     "price": "1,66",
@@ -24,7 +24,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "bi1pc3292",
+    "id": "lq27lfi1v",
     "store": "Kaufland",
     "title": "GIOVANNI RANA",
     "price": "2,79",
@@ -36,7 +36,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "2uvyf1q51",
+    "id": "6ecdxloac",
     "store": "Kaufland",
     "title": "K-CLASSIC",
     "price": "1,39",
@@ -48,7 +48,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "3nv6fdgw5",
+    "id": "mfecmnem4",
     "store": "Kaufland",
     "title": "HENGLEIN",
     "price": "0,99",
@@ -60,7 +60,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "jj9vas4cz",
+    "id": "sulc1g4d6",
     "store": "Kaufland",
     "title": "Pizza Salami",
     "price": "0,89",
@@ -72,7 +72,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "vip43vqho",
+    "id": "nz5dvtum4",
     "store": "Kaufland",
     "title": "FINISH",
     "price": "3,00",
@@ -80,6 +80,18 @@
     "discount": "73%",
     "image": "🍺",
     "description": "(1 kg = 2.39)",
+    "isStudentDeal": true,
+    "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
+  },
+  {
+    "id": "fqitwqz46",
+    "store": "Kaufland",
+    "title": "BARILLA",
+    "price": "0,88",
+    "oldPrice": "19,99",
+    "discount": "96%",
+    "image": "🍝",
+    "description": "(1 kg = 7.95 - 8.37)",
     "isStudentDeal": true,
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   }
