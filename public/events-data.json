@@ -1,126 +1,5 @@
 [
   {
-    "title": "PowerDance",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "location": "musa (Salon)",
-    "category": "Party",
-    "description": "tags pop, rock, electro",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45891461&date=2026-12-04",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Lorenz Büffel Vorverkauf",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "location": "Alpenmax",
-    "category": "Party",
-    "description": "",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47455499_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47455499&date=2026-12-04",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "NACHT DER SCHATTEN",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Party",
-    "description": "tags ebm, electro",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47256521_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47256521&date=2026-12-04",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Toby Rudolph Der kann ja zaubern!",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47818696&date=2026-12-04",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Improsant Ho, ho, ho! - Die Impro-Weihnachtsshow",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Ho, ho, ho - Die Impro-Weihnachtsshow tags drama, krimi",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47048299&date=2026-12-04",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "THE PSYCHO JUNIORS | WEGEN KRANKHEIT VERSCHOBEN!",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Kultur",
-    "description": "",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47256522_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47256522&date=2026-12-05",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "40+ BEATZ",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Kultur",
-    "description": "Tanzvergnügen für Erwachsene, 9,00 €",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47813117&date=2026-12-05",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Mama geht Tanzen",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "location": "Alpenmax",
-    "category": "Party",
-    "description": "tags charts, 90er, 2000er",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/5592_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47827723&date=2026-12-05",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "wirsinddienacht",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Party",
-    "description": "tags pop, rock, metal, punk, indie",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47925282_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47925282&date=2026-12-05",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "VOLLLAUT – Die Mitsingparty",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "location": "Alpenmax",
-    "category": "Party",
-    "description": "tags (teilw.) eintritt frei, pop, rock, schlager, charts",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47741587_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47741587&date=2026-12-05",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "stille hunde Eine Weihnachtsgeschichte",
-    "date": "2026-12-05",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Eine Weihnachtsgeschichte",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46876198&date=2026-12-05",
-    "source": "wasgehtingoettingen"
-  },
-  {
     "title": "#wirsinddienacht",
     "date": "2026-12-05",
     "time": "20:00",
@@ -136,44 +15,11 @@
     "date": "2026-12-07",
     "time": "20:00",
     "location": "Exil",
-    "category": "Party",
-    "description": "Lindy Hop & Swing tags (teilw.) eintritt frei",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47256523_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47256523&date=2026-12-07",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "QuerQuassler feat. Die Improthesen Stille Nacht? Von wegen!",
-    "date": "2026-12-08",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Stille Nacht? Von wegen!",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47449416&date=2026-12-08",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "LIVE MUSIK",
-    "date": "2026-12-09",
-    "time": "20:00",
-    "location": "Dots",
-    "category": "Kultur",
-    "description": "",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/40293676_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=40293676&date=2026-12-09",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Joab Nist: Notes of Berlin – Die Show",
-    "date": "2026-12-09",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Kultur",
-    "description": "Joab Nist",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45113599&date=2026-12-09",
-    "source": "wasgehtingoettingen"
+    "description": "Live Music & Party @ Exil",
+    "image": "https://exil-web.de/wp-content/uploads/2025/06/SWINGAROUND.jpeg",
+    "link": "https://exil-web.de/event/swing-a-round-2-4-2-2-3-2/2026-12-07/",
+    "source": "Exil",
+    "category": "Kultur"
   },
   {
     "id": "jones-ap-2026-12-09",
@@ -198,28 +44,6 @@
     "source": "Thanners"
   },
   {
-    "title": "VLAD IN TEARS",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Kultur",
-    "description": "tags gitarre, klavier",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47355679_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47355679&date=2026-12-10",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "STOPPOK",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Kultur",
-    "description": "RUND-Reise – die SOLO-Tour 2026, 38,00 € tags rock, folk, blues",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45113672&date=2026-12-10",
-    "source": "wasgehtingoettingen"
-  },
-  {
     "id": "jones-wings-2026-12-10",
     "location": "Mr. Jones",
     "title": "Wings Thursday",
@@ -231,92 +55,15 @@
     "link": "https://www.mrjones.de"
   },
   {
-    "title": "Rock gegen Rheuma",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Party",
-    "description": "tags rock",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45891462&date=2026-12-11",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Hans Gerzlich Ihr Sünderlein kommet",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Party",
-    "description": "Ihr Sünderlein kommet!",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46519198&date=2026-12-11",
-    "source": "wasgehtingoettingen"
-  },
-  {
     "title": "GET DOWN",
     "date": "2026-12-11",
     "time": "20:00",
     "location": "Exil",
-    "category": "Party",
-    "description": "tags funk, hip-hop, soul, black",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47355680_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47355680&date=2026-12-11",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Die Legende von Nord",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Kultur",
-    "description": "FROST Tour 2026 tags metal",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45891463&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Back to the 80s",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "Alpenmax",
-    "category": "Party",
-    "description": "tags (teilw.) eintritt frei, pop, rock",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47827724_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47827724&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "wirsinddienacht",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Party",
-    "description": "tags pop, rock, metal, punk, indie",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47925283_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47925283&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Möbus & Welling Die Weihnachtsengel",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Die Weihnachtsengel",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47048488&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Joab Nist - „Notes of Berlin“",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "musa",
-    "category": "Kultur",
-    "description": "",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46965463&date=2026-12-12",
-    "source": "wasgehtingoettingen"
+    "description": "Live Music & Party @ Exil",
+    "image": "https://exil-web.de/wp-content/uploads/2026/11/GET-DOWN-Kopie-960x1280.jpg",
+    "link": "https://exil-web.de/event/3454/2026-12-11/",
+    "source": "Exil",
+    "category": "Kultur"
   },
   {
     "title": "#wirsinddienacht",
@@ -328,28 +75,6 @@
     "link": "https://exil-web.de/event/wirsinddienacht-3-4/2026-12-12/",
     "source": "Exil",
     "category": "Kultur"
-  },
-  {
-    "title": "GTD Comedy Slam",
-    "date": "2026-12-13",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Kultur",
-    "description": "tags comedy",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45891464&date=2026-12-13",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "stille hunde Eine Weihnachtsgeschichte",
-    "date": "2026-12-13",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Eine Weihnachtsgeschichte",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46876341&date=2026-12-13",
-    "source": "wasgehtingoettingen"
   },
   {
     "location": "Sparkassen-Arena",
@@ -366,44 +91,11 @@
     "date": "2026-12-14",
     "time": "20:00",
     "location": "Exil",
-    "category": "Party",
-    "description": "Lindy Hop & Swing tags (teilw.) eintritt frei",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47355681_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47355681&date=2026-12-14",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Apex-Theaterclub",
-    "date": "2026-12-14",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Freispiel!",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47537201&date=2026-12-14",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "stille hunde Eine Weihnachtsgeschichte",
-    "date": "2026-12-15",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Eine Weihnachtsgeschichte",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46876359&date=2026-12-15",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Bernd Gieseking Ab dafür! – Der satirische Jahresrückblick 2026",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Ab dafür! Der Satirische Jahresrückblick 2026 tags kabarett",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46796721&date=2026-12-16",
-    "source": "wasgehtingoettingen"
+    "description": "Live Music & Party @ Exil",
+    "image": "https://exil-web.de/wp-content/uploads/2025/06/SWINGAROUND.jpeg",
+    "link": "https://exil-web.de/event/swing-a-round-2-4-2-2-3-2/2026-12-14/",
+    "source": "Exil",
+    "category": "Kultur"
   },
   {
     "id": "jones-ap-2026-12-16",
@@ -428,17 +120,6 @@
     "source": "Thanners"
   },
   {
-    "title": "Bernd Gieseking",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Ab dafür! Der Satirische Jahresrückblick 2026 tags kabarett",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46796722&date=2026-12-17",
-    "source": "wasgehtingoettingen"
-  },
-  {
     "id": "jones-wings-2026-12-17",
     "location": "Mr. Jones",
     "title": "Wings Thursday",
@@ -459,6 +140,16 @@
     "link": "https://exil-web.de/event/klangwelt-2-2/2026-12-18/",
     "source": "Exil",
     "category": "Kultur"
+  },
+  {
+    "location": "Sparkassen-Arena",
+    "title": "🏀 Heimspiel",
+    "date": "2026-12-19",
+    "time": "18:30",
+    "description": "BBL Heimspiel gegen ProA. Jetzt Tickets sichern!",
+    "category": "Sports",
+    "image": "/images/bg-logo.png",
+    "link": "https://www.ticket-onlineshop.com/ols/bggoettingen/de/tageskarten/channel/shop/index"
   },
   {
     "title": "COMEDYFLASH – die Stand Up Comedy Show",
@@ -721,6 +412,17 @@
     "description": "Live Music & Party @ Exil",
     "image": "https://exil-web.de/wp-content/uploads/2026/10/Poster-web-ohne-960x1280.jpg",
     "link": "https://exil-web.de/event/comedyflash-die-stand-up-comedy-show/2027-02-27/",
+    "source": "Exil",
+    "category": "Kultur"
+  },
+  {
+    "title": "SWING-A-ROUND",
+    "date": "2027-03-01",
+    "time": "20:00",
+    "location": "Exil",
+    "description": "Live Music & Party @ Exil",
+    "image": "https://exil-web.de/wp-content/uploads/2025/06/SWINGAROUND.jpeg",
+    "link": "https://exil-web.de/event/swing-a-round-2-4-2-2-3-2/2027-03-01/",
     "source": "Exil",
     "category": "Kultur"
   },
