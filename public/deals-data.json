@@ -1,6 +1,66 @@
 [
   {
-    "id": "nhwqctlte",
+    "id": "ymegbvqfj",
+    "store": "Rewe",
+    "title": "Maggi Fix Spaghetti Bolognese",
+    "price": "1,09",
+    "oldPrice": null,
+    "discount": null,
+    "image": "🍺",
+    "description": "je 36-g-Btl., (1 kg = 10,83 €)",
+    "isStudentDeal": true,
+    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
+  },
+  {
+    "id": "9opdpdgau",
+    "store": "Rewe",
+    "title": "Wagner Die Backfrische Mozzarella",
+    "price": "1,79",
+    "oldPrice": "3,69",
+    "discount": "51%",
+    "image": "🍕",
+    "description": "tiefgefroren, je 350-g-Pckg., (1 kg = 5,11 €)",
+    "isStudentDeal": true,
+    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
+  },
+  {
+    "id": "zb4bhms84",
+    "store": "Rewe",
+    "title": "Wagner Big City Pizza BBQ Chicken",
+    "price": "1,79",
+    "oldPrice": "3,69",
+    "discount": "51%",
+    "image": "🍕",
+    "description": "tiefgefroren, je 440-g-Pckg., (1 kg = 4,07 €)",
+    "isStudentDeal": true,
+    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
+  },
+  {
+    "id": "jomtvd9ez",
+    "store": "Rewe",
+    "title": "Heineken Premium Beer oder alkoholfrei",
+    "price": "4,99",
+    "oldPrice": null,
+    "discount": null,
+    "image": "🍺",
+    "description": "versch. Sorten, je 6 x 0,33-l-Fl.-Sixpack, (1 l = 2,52 €), zzgl. 0,48 € Pfand",
+    "isStudentDeal": true,
+    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
+  },
+  {
+    "id": "zw4knfwfh",
+    "store": "Rewe",
+    "title": "De Cecco Pasta",
+    "price": "1,11",
+    "oldPrice": "2,69",
+    "discount": "59%",
+    "image": "🍝",
+    "description": "versch. Ausformungen, je 500-g-Pckg., (1 kg = 2,22 €)",
+    "isStudentDeal": true,
+    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
+  },
+  {
+    "id": "ar0gya6xr",
     "store": "Kaufland",
     "title": "Barilla Classic Nudeln",
     "price": "1,49",
@@ -12,7 +72,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "vhwm2yjpu",
+    "id": "ymdix0huf",
     "store": "Kaufland",
     "title": "BECK'S",
     "price": "9,99",
@@ -24,7 +84,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "xp9ue76po",
+    "id": "o6win3bfh",
     "store": "Kaufland",
     "title": "TANTE FANNY",
     "price": "1,99",
@@ -36,7 +96,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "8k0sgcozw",
+    "id": "nlo4l2p4w",
     "store": "Kaufland",
     "title": "Cookie Spekulatius- oder",
     "price": "1,49",
@@ -48,7 +108,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "lp438e5vc",
+    "id": "j12hht33p",
     "store": "Kaufland",
     "title": "KROMBACHER",
     "price": "10,99",
@@ -60,7 +120,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "6sp97dny7",
+    "id": "x1r520nxw",
     "store": "Kaufland",
     "title": "DR. OETKER",
     "price": "1,79",
