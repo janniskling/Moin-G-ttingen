@@ -1,6 +1,6 @@
 [
   {
-    "id": "3ogf00rlr",
+    "id": "18rcv849x",
     "store": "Kaufland",
     "title": "Barilla Classic Nudeln",
     "price": "1,49",
@@ -12,7 +12,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "ygoroelmc",
+    "id": "vhmplnsr7",
     "store": "Kaufland",
     "title": "BECK'S",
     "price": "9,99",
@@ -24,7 +24,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "clna1tx9w",
+    "id": "qvi3workl",
     "store": "Kaufland",
     "title": "TANTE FANNY",
     "price": "1,99",
@@ -36,7 +36,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "zmoulwxuv",
+    "id": "pq1as3k52",
     "store": "Kaufland",
     "title": "Cookie Spekulatius- oder",
     "price": "1,49",
@@ -48,7 +48,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "01oo6wx03",
+    "id": "pttswk8gy",
     "store": "Kaufland",
     "title": "KROMBACHER",
     "price": "10,99",
@@ -60,14 +60,74 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "6tejh2si0",
+    "id": "to0n485l8",
     "store": "Kaufland",
     "title": "DR. OETKER",
-    "price": "1,79",
+    "price": "0,88",
+    "oldPrice": "7,99",
+    "discount": "89%",
+    "image": "🍺",
+    "description": "(1 kg = 3.32 - 6.03)",
+    "isStudentDeal": true,
+    "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
+  },
+  {
+    "id": "9usq1n7yt",
+    "store": "Kaufland",
+    "title": "ORIGINAL WAGNER",
+    "price": "4,29",
+    "oldPrice": null,
+    "discount": null,
+    "image": "🍕",
+    "description": "(1 kg = 6.24) / (1 kg = 5.96)**",
+    "isStudentDeal": true,
+    "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
+  },
+  {
+    "id": "nbe0zxk3l",
+    "store": "Kaufland",
+    "title": "WARSTEINER",
+    "price": "9,99",
+    "oldPrice": "10,99",
+    "discount": "9%",
+    "image": "🍺",
+    "description": "je Ka. 20 x 0,5-l-Fl.",
+    "isStudentDeal": true,
+    "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
+  },
+  {
+    "id": "4z12fybnn",
+    "store": "Kaufland",
+    "title": "ALPENHAIN",
+    "price": "1,00",
+    "oldPrice": "7,00",
+    "discount": "86%",
+    "image": "🍺",
+    "description": "(1 kg = 8.00)",
+    "isStudentDeal": true,
+    "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
+  },
+  {
+    "id": "5z2dwj1ax",
+    "store": "Kaufland",
+    "title": "PAULANER",
+    "price": "7,00",
     "oldPrice": null,
     "discount": null,
     "image": "🍺",
-    "description": "(1 kg = 4.37 - 5.60)",
+    "description": "(1 l = 1.76)",
+    "isStudentDeal": true,
+    "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
+  },
+  {
+    "id": "zgujspc68",
+    "store": "Kaufland",
+    "title": "DOPPIO PASSO",
+    "price": "3,99",
+    "oldPrice": "7,99",
+    "discount": "50%",
+    "image": "🍺",
+    "description": "(1 l = 5.32)",
     "isStudentDeal": true,
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   }
