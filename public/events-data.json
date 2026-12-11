@@ -1,38 +1,5 @@
 [
   {
-    "title": "VLAD IN TEARS",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Kultur",
-    "description": "tags gitarre, klavier",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47355679_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47355679&date=2026-12-10",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "STOPPOK",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Kultur",
-    "description": "RUND-Reise – die SOLO-Tour 2026, 38,00 € tags rock, folk, blues",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45113672&date=2026-12-10",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "id": "jones-wings-2026-12-10",
-    "location": "Mr. Jones",
-    "title": "Wings Thursday",
-    "date": "2026-12-10",
-    "time": "18:00",
-    "description": "All You Can Eat Chicken Wings! Reservierung empfohlen.",
-    "category": "Sonstiges",
-    "image": "/images/chicken-wings.jpg",
-    "link": "https://www.mrjones.de"
-  },
-  {
     "title": "Rock gegen Rheuma",
     "date": "2026-12-11",
     "time": "20:00",
@@ -471,15 +438,81 @@
     "link": "https://www.mrjones.de"
   },
   {
+    "title": "Rock gegen Rheuma",
+    "date": "2026-12-25",
+    "time": "20:00",
+    "location": "musa (Saal)",
+    "category": "Party",
+    "description": "tags rock",
+    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45891466&date=2026-12-25",
+    "source": "wasgehtingoettingen"
+  },
+  {
+    "title": "ALPE KARAOKE SHOW – CHRISTMAS EDITION",
+    "date": "2026-12-25",
+    "time": "20:00",
+    "location": "Alpenmax",
+    "category": "Party",
+    "description": "Eintritt: 9,50 € tags (teilw.) eintritt frei, rock, schlager, charts",
+    "image": "https://www.wasgehtingoettingen.de/images/termine/48019517_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=48019517&date=2026-12-25",
+    "source": "wasgehtingoettingen"
+  },
+  {
     "title": "BEST 80s",
     "date": "2026-12-25",
     "time": "20:00",
     "location": "Exil",
-    "description": "Live Music & Party @ Exil",
-    "image": "https://exil-web.de/wp-content/uploads/2024/02/Best-80s-960x1280.jpg",
-    "link": "https://exil-web.de/event/best-80s/2026-12-25/",
-    "source": "Exil",
-    "category": "Kultur"
+    "category": "Party",
+    "description": "Eintritt: 7,- €",
+    "image": "https://www.wasgehtingoettingen.de/images/termine/47455272_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47455272&date=2026-12-25",
+    "source": "wasgehtingoettingen"
+  },
+  {
+    "title": "MOTÖRHEAD CZ REVIVAL",
+    "date": "2026-12-26",
+    "time": "20:00",
+    "location": "Exil",
+    "category": "Kultur",
+    "description": "tags rock, metal, rock-n-roll, blues",
+    "image": "https://www.wasgehtingoettingen.de/images/termine/47556653_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47556653&date=2026-12-26",
+    "source": "wasgehtingoettingen"
+  },
+  {
+    "title": "swing-a-round",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "location": "Exil",
+    "category": "Party",
+    "description": "Lindy Hop & Swing tags swing,  lindy hop,  tanzen,  party,  20s",
+    "image": "https://www.wasgehtingoettingen.de/images/locs/6004_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=2311875&date=2026-12-28",
+    "source": "wasgehtingoettingen"
+  },
+  {
+    "title": "KICKSTART -> 1 EURO PARTY",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "location": "Alpenmax",
+    "category": "Party",
+    "description": "Eintritt: 7,00 €",
+    "image": "https://www.wasgehtingoettingen.de/images/termine/48019516_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=48019516&date=2026-12-28",
+    "source": "wasgehtingoettingen"
+  },
+  {
+    "title": "Open Mic - Göttingen",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "location": "Exil",
+    "category": "Kultur",
+    "description": "tags comedy",
+    "image": "https://www.wasgehtingoettingen.de/images/termine/47340974_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47340974&date=2026-12-29",
+    "source": "wasgehtingoettingen"
   },
   {
     "id": "jones-ap-2026-12-30",
@@ -502,6 +535,39 @@
     "image": "/images/wheat-beer.jpg",
     "link": "http://www.thanners-goettingen.de",
     "source": "Thanners"
+  },
+  {
+    "title": "Rock gegen Rheuma Silvester 26/27",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "location": "musa (Saal)",
+    "category": "Party",
+    "description": "DJ Albi tags rock",
+    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47813118&date=2026-12-31",
+    "source": "wasgehtingoettingen"
+  },
+  {
+    "title": "Vorverkauf",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "location": "Alpenmax",
+    "category": "Party",
+    "description": "Eintritt: 9,00 €",
+    "image": "https://www.wasgehtingoettingen.de/images/termine/48019518_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=48019518&date=2026-12-31",
+    "source": "wasgehtingoettingen"
+  },
+  {
+    "title": "ALLSTARS SILVESTER PARTY",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "location": "Exil",
+    "category": "Party",
+    "description": "VVK 7,00 €",
+    "image": "https://www.wasgehtingoettingen.de/images/termine/47827519_b.jpg",
+    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47827519&date=2026-12-31",
+    "source": "wasgehtingoettingen"
   },
   {
     "id": "jones-wings-2026-12-31",
