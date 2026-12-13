@@ -1,72 +1,6 @@
 [
   {
-    "title": "Die Legende von Nord",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Kultur",
-    "description": "FROST Tour 2026 tags metal",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45891463&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Back to the 80s",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "Alpenmax",
-    "category": "Party",
-    "description": "tags (teilw.) eintritt frei, pop, rock",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47827724_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47827724&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "wirsinddienacht",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Party",
-    "description": "tags pop, rock, metal, punk, indie",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47925283_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47925283&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Möbus & Welling Die Weihnachtsengel",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "APEX",
-    "category": "Kultur",
-    "description": "Die Weihnachtsengel",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47048488&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "Joab Nist - „Notes of Berlin“",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "musa",
-    "category": "Kultur",
-    "description": "",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46965463&date=2026-12-12",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "#wirsinddienacht",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "location": "Exil",
-    "description": "Live Music & Party @ Exil",
-    "image": "https://exil-web.de/wp-content/uploads/2026/11/web-wsdnKI-960x1280.png",
-    "link": "https://exil-web.de/event/wirsinddienacht-3-4/2026-12-12/",
-    "source": "Exil",
-    "category": "Kultur"
-  },
-  {
-    "title": "GTD Comedy Slam",
+    "title": "GTD Comedy Slam - Nürnberg",
     "date": "2026-12-13",
     "time": "20:00",
     "location": "musa (Saal)",
@@ -86,16 +20,6 @@
     "image": "https://www.wasgehtingoettingen.de/images/locs/3342_b.jpg",
     "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=46876341&date=2026-12-13",
     "source": "wasgehtingoettingen"
-  },
-  {
-    "location": "Sparkassen-Arena",
-    "title": "🏀 Heimspiel",
-    "date": "2026-12-13",
-    "time": "15:00",
-    "description": "BBL Heimspiel gegen ProA. Jetzt Tickets sichern!",
-    "category": "Sports",
-    "image": "/images/bg-logo.png",
-    "link": "https://www.ticket-onlineshop.com/ols/bggoettingen/de/tageskarten/channel/shop/index"
   },
   {
     "title": "SWING-A-ROUND",
@@ -175,7 +99,7 @@
     "source": "Thanners"
   },
   {
-    "title": "Bernd Gieseking",
+    "title": "Bernd Gieseking Ab dafür! Der Satirische Jahresrückblick 2026",
     "date": "2026-12-17",
     "time": "20:00",
     "location": "APEX",
@@ -541,11 +465,11 @@
     "date": "2027-01-04",
     "time": "20:00",
     "location": "Exil",
-    "category": "Party",
-    "description": "Lindy Hop & Swing tags (teilw.) eintritt frei",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47648915_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47648915&date=2027-01-04",
-    "source": "wasgehtingoettingen"
+    "description": "Live Music & Party @ Exil",
+    "image": "https://exil-web.de/wp-content/uploads/2025/06/SWINGAROUND.jpeg",
+    "link": "https://exil-web.de/event/swing-a-round-2-4-2-2-3-2/2027-01-04/",
+    "source": "Exil",
+    "category": "Kultur"
   },
   {
     "id": "jones-ap-2027-01-06",
@@ -797,6 +721,17 @@
     "description": "Live Music & Party @ Exil",
     "image": "https://exil-web.de/wp-content/uploads/2026/10/Poster-web-ohne-960x1280.jpg",
     "link": "https://exil-web.de/event/comedyflash-die-stand-up-comedy-show/2027-03-27/",
+    "source": "Exil",
+    "category": "Kultur"
+  },
+  {
+    "title": "SWING-A-ROUND",
+    "date": "2027-03-29",
+    "time": "20:00",
+    "location": "Exil",
+    "description": "Live Music & Party @ Exil",
+    "image": "https://exil-web.de/wp-content/uploads/2025/06/SWINGAROUND.jpeg",
+    "link": "https://exil-web.de/event/swing-a-round-2-4-2-2-3-2/2027-03-29/",
     "source": "Exil",
     "category": "Kultur"
   },
