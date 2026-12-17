@@ -1,6 +1,6 @@
 [
   {
-    "id": "6algkwwrr",
+    "id": "jv5asbabb",
     "store": "Kaufland",
     "title": "COCA-COLA, FANTA, SPRITE",
     "price": "1,25",
@@ -12,7 +12,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "dk9euvc9h",
+    "id": "y7zc72bmm",
     "store": "Kaufland",
     "title": "LIMITIERT: MAX. 3 SIXPACKS",
     "price": "1,69",
@@ -24,7 +24,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "qvuqxhhtk",
+    "id": "9rep3ye8h",
     "store": "Kaufland",
     "title": "ORIGINAL WAGNER",
     "price": "1,66",
@@ -36,7 +36,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "tw6narbgy",
+    "id": "ydo06n488",
     "store": "Kaufland",
     "title": "Pizza-Donut Flammkuchen",
     "price": "0,89",
@@ -48,7 +48,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "7sa0d2f06",
+    "id": "d5o960loh",
     "store": "Kaufland",
     "title": "VELTINS",
     "price": "3,99",
@@ -56,6 +56,18 @@
     "discount": "25%",
     "image": "🍺",
     "description": "je Packg. 6 x 0,33-l-Fl.",
+    "isStudentDeal": true,
+    "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
+  },
+  {
+    "id": "l2355xp6a",
+    "store": "Kaufland",
+    "title": "PAULANER",
+    "price": "13,99",
+    "oldPrice": null,
+    "discount": null,
+    "image": "🍺",
+    "description": "je Ka. 20 x 0,5-l-Fl.",
     "isStudentDeal": true,
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   }
