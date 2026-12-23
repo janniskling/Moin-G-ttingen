@@ -1,42 +1,6 @@
 [
   {
-    "id": "mma8y4g9j",
-    "store": "Rewe",
-    "title": "Kölln Hafer-Porridge",
-    "price": "2,49",
-    "oldPrice": null,
-    "discount": null,
-    "image": "🍺",
-    "description": "Beere, je 375-g-Pckg., (1 kg = 6,64 €)",
-    "isStudentDeal": true,
-    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
-  },
-  {
-    "id": "0sbeb2sml",
-    "store": "Rewe",
-    "title": "Maggi 5 Minuten Terrine Nudeln in Rahmsauce",
-    "price": "0,99",
-    "oldPrice": null,
-    "discount": null,
-    "image": "🍝",
-    "description": "je 61-g-Becher, (1 kg = 16,23 €)",
-    "isStudentDeal": true,
-    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
-  },
-  {
-    "id": "rakzjt1n3",
-    "store": "Rewe",
-    "title": "3 Glocken Genuss Pur Pasta",
-    "price": "0,99",
-    "oldPrice": "3,99",
-    "discount": "75%",
-    "image": "🍝",
-    "description": "versch. Ausformungen, je 500-g-Btl., (1 kg = 1,98 €)",
-    "isStudentDeal": true,
-    "link": "https://www.rewe.de/angebote/goettingen-weende/540361/rewe-markt-weender-landstr-76/"
-  },
-  {
-    "id": "8bileqbaw",
+    "id": "74fl5unvt",
     "store": "Kaufland",
     "title": "KROMBACHER",
     "price": "10,99",
@@ -48,7 +12,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "djt1czck0",
+    "id": "zjs2d2co5",
     "store": "Kaufland",
     "title": "Toasty Cheese",
     "price": "0,89",
@@ -60,7 +24,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "q5bnc3w9r",
+    "id": "5o5s7go0m",
     "store": "Kaufland",
     "title": "Pizza Margherita",
     "price": "0,89",
@@ -72,7 +36,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "cakimmlxl",
+    "id": "ivnuqvxt2",
     "store": "Kaufland",
     "title": "Erdbeer-Croissant",
     "price": "1,49",
@@ -84,7 +48,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "qotsc0m6n",
+    "id": "7afcbhhc8",
     "store": "Kaufland",
     "title": "Helle Weizenkruste",
     "price": "1,49",
@@ -96,7 +60,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "h1fvzzwie",
+    "id": "7kt4o8jao",
     "store": "Kaufland",
     "title": "PAULANER",
     "price": "0,99",
@@ -108,7 +72,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "su583du1y",
+    "id": "mqdozb2m5",
     "store": "Kaufland",
     "title": "BARILLA",
     "price": "1,69",
@@ -120,7 +84,7 @@
     "link": "https://filiale.kaufland.de/angebote/uebersicht.html?cid=DE:6800&kloffer-category=0001_TopArticle"
   },
   {
-    "id": "6j4g7gt6c",
+    "id": "e7yrccqmb",
     "store": "Kaufland",
     "title": "Barilla Classic Nudeln",
     "price": "1,79",
