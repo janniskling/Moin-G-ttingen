@@ -1,16 +1,5 @@
 [
   {
-    "id": "jones-wings-2026-12-24",
-    "location": "Mr. Jones",
-    "title": "Wings Thursday",
-    "date": "2026-12-24",
-    "time": "18:00",
-    "description": "All You Can Eat Chicken Wings! Reservierung empfohlen.",
-    "category": "Sonstiges",
-    "image": "/images/chicken-wings.jpg",
-    "link": "https://www.mrjones.de"
-  },
-  {
     "title": "Rock gegen Rheuma",
     "date": "2026-12-25",
     "time": "20:00",
@@ -27,7 +16,7 @@
     "time": "20:00",
     "location": "Alpenmax",
     "category": "Party",
-    "description": "Eintritt: 9,50 € tags (teilw.) eintritt frei, rock, schlager, charts",
+    "description": "tags (teilw.) eintritt frei, rock, schlager, charts",
     "image": "https://www.wasgehtingoettingen.de/images/termine/48019517_b.jpg",
     "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=48019517&date=2026-12-25",
     "source": "wasgehtingoettingen"
@@ -38,7 +27,7 @@
     "time": "20:00",
     "location": "Exil",
     "category": "Party",
-    "description": "Eintritt: 7,- €",
+    "description": "",
     "image": "https://www.wasgehtingoettingen.de/images/termine/47455272_b.jpg",
     "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47455272&date=2026-12-25",
     "source": "wasgehtingoettingen"
