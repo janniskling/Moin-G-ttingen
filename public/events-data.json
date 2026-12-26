@@ -1,38 +1,5 @@
 [
   {
-    "title": "Rock gegen Rheuma",
-    "date": "2026-12-25",
-    "time": "20:00",
-    "location": "musa (Saal)",
-    "category": "Party",
-    "description": "tags rock",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/4356_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=45891466&date=2026-12-25",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "ALPE KARAOKE SHOW – CHRISTMAS EDITION",
-    "date": "2026-12-25",
-    "time": "20:00",
-    "location": "Alpenmax",
-    "category": "Party",
-    "description": "tags (teilw.) eintritt frei, rock, schlager, charts",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/48019517_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=48019517&date=2026-12-25",
-    "source": "wasgehtingoettingen"
-  },
-  {
-    "title": "BEST 80s",
-    "date": "2026-12-25",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Party",
-    "description": "",
-    "image": "https://www.wasgehtingoettingen.de/images/termine/47455272_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=47455272&date=2026-12-25",
-    "source": "wasgehtingoettingen"
-  },
-  {
     "title": "MOTÖRHEAD CZ REVIVAL",
     "date": "2026-12-26",
     "time": "20:00",
@@ -49,7 +16,7 @@
     "time": "20:00",
     "location": "Alpenmax",
     "category": "Party",
-    "description": "Eintritt: 8,90 € tags (teilw.) eintritt frei, 2000er",
+    "description": "tags (teilw.) eintritt frei, 2000er",
     "image": "https://www.wasgehtingoettingen.de/images/termine/48120027_b.jpg",
     "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=48120027&date=2026-12-26",
     "source": "wasgehtingoettingen"
@@ -66,23 +33,12 @@
     "source": "wasgehtingoettingen"
   },
   {
-    "title": "swing-a-round",
-    "date": "2026-12-28",
-    "time": "20:00",
-    "location": "Exil",
-    "category": "Party",
-    "description": "Lindy Hop & Swing tags swing,  lindy hop,  tanzen,  party,  20s",
-    "image": "https://www.wasgehtingoettingen.de/images/locs/6004_b.jpg",
-    "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=2311875&date=2026-12-28",
-    "source": "wasgehtingoettingen"
-  },
-  {
     "title": "KICKSTART -> 1 EURO PARTY",
     "date": "2026-12-28",
     "time": "20:00",
     "location": "Alpenmax",
     "category": "Party",
-    "description": "Eintritt: 7,00 €",
+    "description": "",
     "image": "https://www.wasgehtingoettingen.de/images/termine/48019516_b.jpg",
     "link": "https://www.wasgehtingoettingen.de/termin_details.php?id=48019516&date=2026-12-28",
     "source": "wasgehtingoettingen"
@@ -688,6 +644,17 @@
     "description": "Live Music & Party @ Exil",
     "image": "https://exil-web.de/wp-content/uploads/2025/06/SWINGAROUND.jpeg",
     "link": "https://exil-web.de/event/swing-a-round-2-4-2-2-3-2/2027-04-12/",
+    "source": "Exil",
+    "category": "Kultur"
+  },
+  {
+    "title": "SWING-A-ROUND",
+    "date": "2027-04-19",
+    "time": "20:00",
+    "location": "Exil",
+    "description": "Live Music & Party @ Exil",
+    "image": "https://exil-web.de/wp-content/uploads/2025/06/SWINGAROUND.jpeg",
+    "link": "https://exil-web.de/event/swing-a-round-2-4-2-2-3-2/2027-04-19/",
     "source": "Exil",
     "category": "Kultur"
   },
